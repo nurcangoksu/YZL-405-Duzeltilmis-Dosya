@@ -1,0 +1,14 @@
+{
+  "dataset": "data/jm1.arff",
+  "target_column": "label",
+  "rows": 7782,
+  "features": 21,
+  "train_rows": 5836,
+  "test_rows": 1946,
+  "class_counts": {
+    "0": 6110,
+    "1": 1672
+  },
+  "test_size": 0.25,
+  "random_state": 42
+}

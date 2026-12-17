@@ -1,0 +1,2 @@
+﻿dataset,rows_after_target_cleanup,features_before_train_only_filter,target,class_0,class_1,train_rows,test_rows,random_state,test_size
+jm1.arff,7782,21,label,6110,1672,5836,1946,42,0.25
